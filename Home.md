@@ -15,3 +15,6 @@ This is where I record my new discoveries as working on the project.
 * background-color: transparent; (default is non-transparent)
 * border: none;
 * outline: none;
+
+## Javascript
+* element.insertAdjacentHTML(position, text);   특정 위치에 텍스트를 삽입함 innerHTML보다 빠름 [MDN Element.insertAdjacentHTML()](https://developer.mozilla.org/ko/docs/Web/API/Element/insertAdjacentHTML)  
