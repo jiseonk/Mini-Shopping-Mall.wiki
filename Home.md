@@ -21,6 +21,6 @@ This is where I record my new discoveries as working on the project.
 
 ## Javascript
 * element.insertAdjacentHTML(position, text);   
-  특정 위치에 텍스트를 삽입함 innerHTML보다 빠름 
+  특정 위치에 텍스트를 삽입함 innerHTML보다 빠름   
   자주 쓰는 postion은 beforeend (element 안에 가장 마지막 child)  
   [MDN Element.insertAdjacentHTML()](https://developer.mozilla.org/ko/docs/Web/API/Element/insertAdjacentHTML)  
